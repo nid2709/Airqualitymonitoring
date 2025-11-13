@@ -1,0 +1,6 @@
+{
+  "api_key": "2d0ad6ab01239dabaee6b82a6bc460006359b11d6ebf9c44e8abe3edced82dfb",
+  "fetch_interval_min": 10,
+  "database_path": "./data/aqi_data.db",
+  "radius_m": 10000
+}
