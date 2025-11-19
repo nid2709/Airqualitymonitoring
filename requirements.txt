@@ -1,4 +1,5 @@
 requests
-pandas
 paho-mqtt
+streamlit
+pandas
 apscheduler

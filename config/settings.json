@@ -1,6 +1,27 @@
 {
   "api_key": "2d0ad6ab01239dabaee6b82a6bc460006359b11d6ebf9c44e8abe3edced82dfb",
-  "fetch_interval_min": 10,
-  "database_path": "./data/aqi_data.db",
-  "radius_m": 10000
+  "default_region": {
+    "location_id": 4757,
+    "name": "Nibelungenplatz Frankfurt",
+    "lat": 50.130056,
+    "lon": 8.693662
+  },
+  "mqtt": {
+    "broker": "localhost",
+    "port": 1883,
+    "topic_region_change": "region/change",
+    "topic_prefix": "aqi"
+  },
+  "service": {
+    "poll_interval": 15
+  },
+  "openaq": {
+    "base_url": "https://api.openaq.org/v3",
+    "locations_limit": 50,
+    "measurements_limit": 10
+  },
+  "storage": {
+    "type": "sqlite",
+    "db_path": "data/aqi_data.db"
+  }
 }
